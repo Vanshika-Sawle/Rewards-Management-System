@@ -130,4 +130,3 @@ Then open `http://localhost:8080`.
 
 - Data is reset on every restart because H2 is in-memory.
 - One seeded transaction is older than 90 days, so it is excluded from rewards.
-- This is a small example focused on clean API design and straightforward point calculation.
